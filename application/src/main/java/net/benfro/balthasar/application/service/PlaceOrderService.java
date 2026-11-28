@@ -1,6 +1,7 @@
 package net.benfro.balthasar.application.service;
 
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import net.benfro.balthasar.application.port.in.PlaceOrderCommand;
@@ -17,7 +18,7 @@ import java.time.Clock;
  * The use case owns the transaction boundary.
  */
 @ApplicationScoped
-@RequiredArgsConstructor
+@RequiredArgsConstructor(onConstructor_ = @Inject)
 class PlaceOrderService implements PlaceOrderUseCase {
 
     private final OrderRepository orders;

@@ -1,6 +1,7 @@
 package net.benfro.balthasar.application.service;
 
 import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
 import net.benfro.balthasar.application.OrderNotFoundException;
@@ -10,7 +11,7 @@ import net.benfro.balthasar.domain.model.Order;
 import net.benfro.balthasar.domain.model.OrderId;
 
 @ApplicationScoped
-@RequiredArgsConstructor
+@RequiredArgsConstructor(onConstructor_ = @Inject)
 class GetOrderService implements GetOrderUseCase {
 
     private final OrderRepository orders;

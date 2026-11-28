@@ -20,7 +20,8 @@ class OrderApiTest {
 
     @Test
     void place_get_and_cancel_an_order() {
-        String location = given().contentType(ContentType.JSON)
+        String location = given()
+                .contentType(ContentType.JSON)
                 .body("""
                         {
                           "customerId": "c-42",
@@ -30,18 +31,18 @@ class OrderApiTest {
                           ]
                         }
                         """)
-                .when().post("/orders")
-                .then().statusCode(201)
+                .when().log().all().post("/orders")
+                .then().log().all().statusCode(201)
                 .extract().header("Location");
 
-        JsonPath order = given().when().get(location)
-                .then().statusCode(200)
+        JsonPath order = given().when().log().all().get(location)
+                .then().log().all().statusCode(200)
                 .body("status", equalTo("PLACED"))
                 .body("lines", hasSize(2))
                 .extract().jsonPath();
         assertEquals(0, new BigDecimal("250.00").compareTo(order.getObject("total", BigDecimal.class)));
 
-        given().when().post(location + "/cancel").then().statusCode(204);
+        given().when().log().all().post(location + "/cancel").then().statusCode(204);
         given().when().get(location).then().statusCode(200).body("status", equalTo("CANCELLED"));
 
         // Domain rule surfaces as 409 through the exception mapper
