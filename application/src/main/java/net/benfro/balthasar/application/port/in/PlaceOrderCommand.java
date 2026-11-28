@@ -1,0 +1,18 @@
+package net.benfro.balthasar.application.port.in;
+
+import lombok.Builder;
+import net.benfro.balthasar.domain.model.Money;
+
+import java.util.List;
+
+@Builder
+public record PlaceOrderCommand(String customerId, List<Line> lines) {
+
+    public PlaceOrderCommand {
+        lines = lines == null ? List.of() : List.copyOf(lines);
+    }
+
+    @Builder
+    public record Line(String productId, int quantity, Money unitPrice) {
+    }
+}

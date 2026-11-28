@@ -1,0 +1,23 @@
+package net.benfro.balthasar.application.service;
+
+import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.transaction.Transactional;
+import lombok.RequiredArgsConstructor;
+import net.benfro.balthasar.application.OrderNotFoundException;
+import net.benfro.balthasar.application.port.in.GetOrderUseCase;
+import net.benfro.balthasar.application.port.out.OrderRepository;
+import net.benfro.balthasar.domain.model.Order;
+import net.benfro.balthasar.domain.model.OrderId;
+
+@ApplicationScoped
+@RequiredArgsConstructor
+class GetOrderService implements GetOrderUseCase {
+
+    private final OrderRepository orders;
+
+    @Override
+    @Transactional
+    public Order getOrder(OrderId id) {
+        return orders.findById(id).orElseThrow(() -> new OrderNotFoundException(id));
+    }
+}
