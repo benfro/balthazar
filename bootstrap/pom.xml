@@ -4,22 +4,22 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>se.example.order</groupId>
-        <artifactId>order-service-parent</artifactId>
+        <groupId>net.benfro.balthasar</groupId>
+        <artifactId>balthasar-service-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>order-bootstrap</artifactId>
+    <artifactId>balthasar-bootstrap</artifactId>
     <description>Assembles the application: adapters + config + wiring. The only module with the Quarkus plugin.</description>
 
     <dependencies>
         <dependency>
-            <groupId>se.example.order</groupId>
-            <artifactId>order-adapter-in-rest</artifactId>
+            <groupId>net.benfro.balthasar</groupId>
+            <artifactId>balthasar-adapter-in-rest</artifactId>
         </dependency>
         <dependency>
-            <groupId>se.example.order</groupId>
-            <artifactId>order-adapter-out-persistence</artifactId>
+            <groupId>net.benfro.balthasar</groupId>
+            <artifactId>balthasar-adapter-out-persistence</artifactId>
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>

@@ -1,4 +1,4 @@
-# order-service: hexagonal Quarkus skeleton
+# balthasar-service: hexagonal Quarkus skeleton
 
 Ports and adapters with Quarkus, MapStruct, Lombok and PostgreSQL (Flyway).
 
@@ -48,9 +48,9 @@ Background reading, roughly in the order it helps to read them:
 This repo is meant to be cloned and renamed, not forked as-is. Two steps:
 
 1. **Rename the Maven coordinates and base package.** Run `./init.sh <new-group-id> <new-artifact-prefix>`,
-   e.g. `./init.sh com.acme.shop shop`. It rewrites the groupId/package (`se.example.order`), the module
-   artifactIds (`order-domain`, `order-application`, ...) and `quarkus.application.name`, and moves the
-   `src/.../se/example/order` directories to match. Use `--dry-run` first to preview. Commit your clone to
+   e.g. `./init.sh com.acme.shop shop`. It rewrites the groupId/package (`net.benfro.balthasar`), the module
+   artifactIds (`balthasar-domain`, `balthasar-application`, ...) and `quarkus.application.name`, and moves the
+   `src/.../net.benfro.balthasar` directories to match. Use `--dry-run` first to preview. Commit your clone to
    git before running it (`git init && git add -A && git commit -m init`) — it edits files and moves
    directories in place with no built-in undo.
 2. **Replace the sample `Order` domain.** The script above only touches coordinates/package — it

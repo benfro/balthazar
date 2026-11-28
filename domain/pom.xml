@@ -4,12 +4,12 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>se.example.order</groupId>
-        <artifactId>order-service-parent</artifactId>
+        <groupId>net.benfro.balthasar</groupId>
+        <artifactId>balthasar-service-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>order-domain</artifactId>
+    <artifactId>balthasar-domain</artifactId>
     <description>Pure domain model. No framework dependencies (Lombok is compile-time only).</description>
 
     <dependencies>

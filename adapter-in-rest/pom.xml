@@ -4,18 +4,18 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>se.example.order</groupId>
-        <artifactId>order-service-parent</artifactId>
+        <groupId>net.benfro.balthasar</groupId>
+        <artifactId>balthasar-service-parent</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <artifactId>order-adapter-in-rest</artifactId>
+    <artifactId>balthasar-adapter-in-rest</artifactId>
     <description>Driving adapter: HTTP/JSON. Talks to the application only through in-ports.</description>
 
     <dependencies>
         <dependency>
-            <groupId>se.example.order</groupId>
-            <artifactId>order-application</artifactId>
+            <groupId>net.benfro.balthasar</groupId>
+            <artifactId>balthasar-application</artifactId>
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
