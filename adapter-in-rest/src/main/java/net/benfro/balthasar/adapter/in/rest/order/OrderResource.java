@@ -1,8 +1,7 @@
-package net.benfro.balthasar.adapter.in.rest;
+package net.benfro.balthasar.adapter.in.rest.order;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
-import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;
 import jakarta.ws.rs.Path;
@@ -14,9 +13,9 @@ import lombok.RequiredArgsConstructor;
 import org.eclipse.microprofile.openapi.annotations.Operation;
 import org.eclipse.microprofile.openapi.annotations.responses.APIResponse;
 import org.eclipse.microprofile.openapi.annotations.tags.Tag;
-import net.benfro.balthasar.application.port.in.CancelOrderUseCase;
-import net.benfro.balthasar.application.port.in.GetOrderUseCase;
-import net.benfro.balthasar.application.port.in.PlaceOrderUseCase;
+import net.benfro.balthasar.application.port.in.order.CancelOrderUseCase;
+import net.benfro.balthasar.application.port.in.order.GetOrderUseCase;
+import net.benfro.balthasar.application.port.in.order.PlaceOrderUseCase;
 import net.benfro.balthasar.domain.model.OrderId;
 
 import java.net.URI;
@@ -26,7 +25,7 @@ import java.net.URI;
  */
 @Path("/orders")
 @Produces(MediaType.APPLICATION_JSON)
-@Consumes(MediaType.APPLICATION_JSON)
+//@Consumes(MediaType.APPLICATION_JSON)
 @RequiredArgsConstructor
 @Tag(name = "Orders")
 public class OrderResource {

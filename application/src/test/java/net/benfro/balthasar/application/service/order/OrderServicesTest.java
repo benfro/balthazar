@@ -1,8 +1,8 @@
-package net.benfro.balthasar.application.service;
+package net.benfro.balthasar.application.service.order;
 
 import org.junit.jupiter.api.Test;
 import net.benfro.balthasar.application.OrderNotFoundException;
-import net.benfro.balthasar.application.port.in.PlaceOrderCommand;
+import net.benfro.balthasar.application.port.in.order.PlaceOrderCommand;
 import net.benfro.balthasar.domain.model.DomainException;
 import net.benfro.balthasar.domain.model.Money;
 import net.benfro.balthasar.domain.model.Order;

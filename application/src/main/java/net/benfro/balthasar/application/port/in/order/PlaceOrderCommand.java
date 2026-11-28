@@ -1,4 +1,4 @@
-package net.benfro.balthasar.application.port.in;
+package net.benfro.balthasar.application.port.in.order;
 
 import lombok.Builder;
 import net.benfro.balthasar.domain.model.Money;

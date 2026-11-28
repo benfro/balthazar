@@ -5,7 +5,7 @@ import io.quarkus.test.junit.QuarkusTest;
 import jakarta.inject.Inject;
 import jakarta.persistence.EntityManager;
 import org.junit.jupiter.api.Test;
-import net.benfro.balthasar.application.port.out.OrderRepository;
+import net.benfro.balthasar.application.port.out.order.OrderRepository;
 import net.benfro.balthasar.domain.model.Money;
 import net.benfro.balthasar.domain.model.Order;
 import net.benfro.balthasar.domain.model.OrderId;

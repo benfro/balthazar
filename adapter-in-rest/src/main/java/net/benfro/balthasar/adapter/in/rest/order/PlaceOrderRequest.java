@@ -1,4 +1,4 @@
-package net.benfro.balthasar.adapter.in.rest;
+package net.benfro.balthasar.adapter.in.rest.order;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotBlank;

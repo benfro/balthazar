@@ -1,4 +1,4 @@
-package net.benfro.balthasar.adapter.in.rest;
+package net.benfro.balthasar.adapter.in.rest.order;
 
 import java.math.BigDecimal;
 import java.time.Instant;

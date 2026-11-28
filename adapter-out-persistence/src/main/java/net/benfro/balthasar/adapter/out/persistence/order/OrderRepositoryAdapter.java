@@ -1,8 +1,8 @@
-package net.benfro.balthasar.adapter.out.persistence;
+package net.benfro.balthasar.adapter.out.persistence.order;
 
 import jakarta.enterprise.context.ApplicationScoped;
 import lombok.RequiredArgsConstructor;
-import net.benfro.balthasar.application.port.out.OrderRepository;
+import net.benfro.balthasar.application.port.out.order.OrderRepository;
 import net.benfro.balthasar.domain.model.Order;
 import net.benfro.balthasar.domain.model.OrderId;
 

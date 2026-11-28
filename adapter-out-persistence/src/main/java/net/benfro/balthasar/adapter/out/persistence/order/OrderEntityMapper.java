@@ -1,4 +1,4 @@
-package net.benfro.balthasar.adapter.out.persistence;
+package net.benfro.balthasar.adapter.out.persistence.order;
 
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;

@@ -1,4 +1,4 @@
-package net.benfro.balthasar.adapter.out.persistence;
+package net.benfro.balthasar.adapter.out.persistence.order;
 
 import jakarta.persistence.CollectionTable;
 import jakarta.persistence.Column;

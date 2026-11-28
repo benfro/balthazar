@@ -1,4 +1,4 @@
-package net.benfro.balthasar.application.port.out;
+package net.benfro.balthasar.application.port.out.order;
 
 import net.benfro.balthasar.domain.model.Order;
 import net.benfro.balthasar.domain.model.OrderId;

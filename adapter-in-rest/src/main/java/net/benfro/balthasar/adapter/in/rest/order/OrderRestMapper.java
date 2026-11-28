@@ -1,8 +1,8 @@
-package net.benfro.balthasar.adapter.in.rest;
+package net.benfro.balthasar.adapter.in.rest.order;
 
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingConstants;
-import net.benfro.balthasar.application.port.in.PlaceOrderCommand;
+import net.benfro.balthasar.application.port.in.order.PlaceOrderCommand;
 import net.benfro.balthasar.domain.model.Money;
 import net.benfro.balthasar.domain.model.Order;
 import net.benfro.balthasar.domain.model.OrderId;

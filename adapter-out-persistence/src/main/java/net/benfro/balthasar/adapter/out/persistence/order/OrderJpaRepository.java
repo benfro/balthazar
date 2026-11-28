@@ -1,4 +1,4 @@
-package net.benfro.balthasar.adapter.out.persistence;
+package net.benfro.balthasar.adapter.out.persistence.order;
 
 import io.quarkus.hibernate.orm.panache.PanacheRepositoryBase;
 import jakarta.enterprise.context.ApplicationScoped;

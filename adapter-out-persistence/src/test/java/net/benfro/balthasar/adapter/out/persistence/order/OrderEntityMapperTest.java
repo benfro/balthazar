@@ -1,6 +1,7 @@
-package net.benfro.balthasar.adapter.out.persistence;
+package net.benfro.balthasar.adapter.out.persistence.order;
 
 import org.junit.jupiter.api.Test;
+
 import net.benfro.balthasar.domain.model.Money;
 import net.benfro.balthasar.domain.model.Order;
 import net.benfro.balthasar.domain.model.OrderId;
